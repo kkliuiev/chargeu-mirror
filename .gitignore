@@ -12,3 +12,5 @@ Thumbs.db
 
 # oembed-заглушки (созданы для резолва discovery-ссылок)
 # оставлены намеренно — не игнорируем
+.playwright-mcp/
+chargeu-mirror-home.png
