@@ -1,0 +1,11 @@
+# логи и временные файлы
+wget.log
+*.log
+.wget-hsts
+robots.txt
+robots.txt.1
+
+# системный мусор
+.DS_Store
+Thumbs.db
+*~
