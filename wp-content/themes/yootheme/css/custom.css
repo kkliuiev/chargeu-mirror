@@ -1,0 +1,18 @@
+.uk-logo img {
+    height: 30px;
+}
+
+.src-line-nolink,
+.src-line .el-link {
+	color: #000 !important;
+	background-color: #434343;
+	display: block;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+.uppercase {
+	text-transform: uppercase;
+}
+.smaller-font {
+	font-size: 12px;
+}
