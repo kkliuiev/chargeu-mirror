@@ -79,3 +79,16 @@ git add -A && git commit -m "update mirror"
 - Сайт: https://chargeu.eu (WordPress, WooCommerce, Qtranslate X, темы Betheme/YOOTheme)
 - Магазин: shop.chargeu.eu (24 товара, языки en/de/fr)
 - Дата снапа: 2026-12-24
+
+## 🌐 Live mirror (GitHub Pages)
+
+**https://kkliuiev.github.io/chargeu-mirror/**
+
+Полная статическая копия www.chargeu.eu. Репо был временно сделан
+публичным, т.к. GitHub Pages на бесплатном плане требует public-репо.
+
+Обновить зеркало онлайн:
+```
+./mirror.sh                       # пересобрать mirror
+git add -A && git commit -m "refresh" && git push   # Pages пересоберётся сам
+```
